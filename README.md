@@ -13,3 +13,4 @@ Add the same env vars in Project Settings → Environment Variables, then deploy
 ## Tabs
 Dashboard (due in 10/5/3/2/1/0 days + overdue) · Customers · Policy Maintenance (policies, documents, record payment w/ receipt) · Payments · Reports (CSV/Excel, optional commission column) · Personal (you & family).
 Documents (Study Certificate, Photo, Aadhaar Proof, Policy Bond, Other) are available for customers, policies and personal records.
+
